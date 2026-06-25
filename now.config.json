@@ -1,0 +1,6 @@
+{
+  "scope": "x_ghr_my_project",
+  "scopeId": "d23639fb836d8310de73db326daad3c8",
+  "name": "My Project",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
